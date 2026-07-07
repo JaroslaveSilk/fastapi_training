@@ -3,6 +3,8 @@ from typing import Optional, Annotated
 
 from fastapi import FastAPI, Path, Query
 
+from trainig_files.main_comma import EducationLevel
+
 app = FastAPI()
 
 
